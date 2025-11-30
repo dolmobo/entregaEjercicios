@@ -1,0 +1,20 @@
+[
+  {
+    "edad": 21,
+    "nombre": "David",
+    "curso": "2DAM"
+  },
+  {
+    "edad": 18,
+    "nombre": "Alejandro",
+    "curso": "2DAM"
+  },
+  {
+    "edad": 20,
+    "nombre": "Hamza",
+    "asignaturas": [
+      "Prog",
+      "BD"
+    ]
+  }
+]
